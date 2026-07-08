@@ -1,0 +1,13 @@
+values=[10,20,30,40,50,60]
+print(values[4])
+print(values[0:3])
+print(values[1:4])
+print(values[2:5])
+print(values[-4])
+print(values[-2])
+print(values[::-1])
+values[2]=70
+print(values)
+values[5]=25
+print(values)
+print(len(values))
